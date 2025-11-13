@@ -1,0 +1,5 @@
+{
+  "name": "Raqamli Vaqt Ko'rsatkichi",
+  "description": "Har soniyada yangilanadigan joriy vaqtni ko'rsatadigan zamonaviy va minimalist raqamli soat ilovasi. React yordamida yaratilgan va Tailwind CSS bilan bezatilgan.",
+  "requestFramePermissions": []
+}
